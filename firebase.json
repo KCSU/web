@@ -41,12 +41,12 @@
         },
         {
           "source": "/about-us/constitution",
-          "destination": "https://docs.google.com/document/d/1yzBEGyGVGohqKL7Woxnf0zJ8EAfA31mBKjmVxNv5wg8",
+          "destination": "https://docs.google.com/document/d/1dp07NeLx8GJMsetdOcVuHjt6HjSTtBRTxIwxZbZ5Og4",
           "type": 301
         },
         {
           "source": "/about-us/standing-orders",
-          "destination": "https://docs.google.com/document/d/1izkmCH05plGgLAjIcfJlkFFyhPhyTBwxBygc3YXoc8Y",
+          "destination": "https://docs.google.com/document/d/1Hv9l71ihSNk0uJ4-HIrIL-_aluzPBWdaAi4N7phnb5g",
           "type": 301
         }
       ],

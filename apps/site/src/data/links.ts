@@ -11,8 +11,8 @@ export const pages = {
 
 export const external = {
   // KCSU documents and forms
-  constitution: 'https://docs.google.com/document/d/1yzBEGyGVGohqKL7Woxnf0zJ8EAfA31mBKjmVxNv5wg8',
-  standingOrders: 'https://docs.google.com/document/d/1izkmCH05plGgLAjIcfJlkFFyhPhyTBwxBygc3YXoc8Y',
+  constitution: 'https://docs.google.com/document/d/1dp07NeLx8GJMsetdOcVuHjt6HjSTtBRTxIwxZbZ5Og4',
+  standingOrders: 'https://docs.google.com/document/d/1Hv9l71ihSNk0uJ4-HIrIL-_aluzPBWdaAi4N7phnb5g',
   privacyPolicy: 'https://docs.google.com/document/d/1TdlqKOIATj2MuTaNxr6W52P9B_6yNuvy/edit',
   hallBooking: 'https://docs.google.com/document/d/12-Jy5xKr6Pa4tNveaJyEHECNGHNNQv7NtNNDAGd9tv4/edit?tab=t.0#heading=h.ict5vuxw9vdv',
   supportInfoSheet: 'https://docs.google.com/document/d/1c6rFJkM2zboboTry1BjkvWEbXmZaCi6u/edit',
